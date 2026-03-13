@@ -1,0 +1,16 @@
+run:
+Masukkan jumlah mata kuliah: 1
+
+---------Mata Kuliah ke-1---------
+Nama Mata Kuliah : pemdas
+Jumlah SKS: 3
+Nilai Huruf: A
+Nilai Mutu pemdas:
+4.0 x 3 = 12.0
+
+===============================
+Total Nilai Mutu  : 12.0
+Total SKS         : 3
+IPS Semester      : 4,00
+=================================
+BUILD SUCCESSFUL (total time: 42 seconds)
